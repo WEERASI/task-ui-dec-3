@@ -15,12 +15,14 @@
     >
       Charts
     </b-button> -->
-    <b-dropdown variant="flat-dark" text="More">
-      <!-- <download-all-prompt v-if="!isMobile" /> -->
-      <b-dropdown-item variant="flat-dark" @click="logout">
-        Logout
-      </b-dropdown-item>
-    </b-dropdown>
+   <b-dropdown variant="flat-dark"> 
+  <template #button-content>
+    <strong>More</strong>
+  </template>
+  <b-dropdown-item variant="flat-dark" @click="logout"> 
+    Logout 
+  </b-dropdown-item> 
+</b-dropdown>
   </div>
 </template>
 
